@@ -1,0 +1,11 @@
+{"repo_files": ["api/routes.py", "api/auth.py", "api/models.py", "web/src/App.tsx", "web/src/Login.tsx", "web/src/Settings.tsx", "db/migrations/001.sql", "db/migrations/002.sql", "package-lock.json", "README.md"],
+ "hot_files": ["package-lock.json", "db/migrations/*"],
+ "tasks": {
+  "add-2fa": ["api/auth.py", "web/src/Login.tsx", "db/migrations/*"],
+  "rate-limit": ["api/routes.py"],
+  "dark-mode": ["web/src/App.tsx", "web/src/Settings.tsx"],
+  "user-avatars": ["api/models.py", "db/migrations/*", "web/src/Settings.tsx"],
+  "upgrade-react": ["package-lock.json", "web/src/App.tsx"],
+  "docs-refresh": ["README.md"],
+  "audit-log": ["api/routes.py", "api/models.py"]
+ }}
